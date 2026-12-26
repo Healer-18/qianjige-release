@@ -6,7 +6,7 @@
 
 **一人坐镇中枢，统御千军万马 · 跨平台多 AI 独立隔离分网、官方协议直连、智能群聊协作与自媒体矩阵桌面工作室**
 
-[![Latest Release](https://img.shields.io/badge/最新版本-v2.1.0-2563eb?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
+[![Latest Release](https://img.shields.io/badge/最新版本-v2.1.1-2563eb?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
 [![Platform](https://img.shields.io/badge/支持系统-Windows%20(.zip%20%2F%20.exe)%20%7C%20macOS%20(M系列%20%2F%20Intel)-e11d48?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
 [![Google Auth](https://img.shields.io/badge/谷歌全家桶-正版%20Chrome%20零延迟融合%20%2B%20AI%20官方协议直连-16a34a?style=flat-square)](#核心亮点)
 [![Proxy](https://img.shields.io/badge/代理内核-内置%20sing--box%20多端口独立分流-0ea5e9?style=flat-square)](#核心亮点)
@@ -27,11 +27,10 @@
 
 | 适用系统 | 推荐下载文件 | 说明 |
 | :--- | :--- | :--- |
-| **Windows 10 / 11（免安装压缩包，防拦截推荐）** | `QianJiGe-Win-x.x.x-x64.zip` | 解压到任意文件夹，双击 `千机阁.exe` 即可运行（不触发浏览器或聊天工具 `.exe` 拦截） |
+| **Windows 10 / 11（免安装压缩包，推荐）** | `QianJiGe-Win-x.x.x-x64.zip` | 解压到任意文件夹，双击 `千机阁.exe` 即可运行（不触发浏览器或聊天工具 `.exe` 拦截） |
 | **Windows 10 / 11（标准安装版）** | `QianJiGe-Setup-x.x.x.exe` | 带桌面快捷方式与向导安装，支持软件内一键在线升级 |
-| **Windows 10 / 11（绿色单文件版）** | `QianJiGe-Win-x.x.x-x64.exe` | 单文件双击即开，免安装 |
-| **macOS Apple Silicon（M1 / M2 / M3 / M4）** | `QianJiGe-Mac-x.x.x-arm64.dmg` 或 `.zip` | 打开后将「千机阁」拖入「应用程序」（首次如遇安全提示，右键 → 打开） |
-| **macOS Intel 芯片** | `QianJiGe-Mac-x.x.x-x64.dmg` 或 `.zip` | 打开后将「千机阁」拖入「应用程序」（首次如遇安全提示，右键 → 打开） |
+| **macOS Apple Silicon（M1 / M2 / M3 / M4）** | `QianJiGe-Mac-x.x.x-arm64.dmg` | 打开后将「千机阁」拖入「应用程序」（首次如遇安全提示，右键 → 打开） |
+| **macOS Intel 芯片** | `QianJiGe-Mac-x.x.x-x64.dmg` | 打开后将「千机阁」拖入「应用程序」（首次如遇安全提示，右键 → 打开） |
 
 ---
 

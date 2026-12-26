@@ -1,14 +1,14 @@
 {
-  "version": "2.1.0",
-  "title": "千机阁 v2.1.0 · AI 官方协议直连 + 未读红点提醒 + 图标拖拽智能排序 + Windows 免安装压缩包",
+  "version": "2.1.1",
+  "title": "千机阁 v2.1.1 · 谷歌融合窗无顶栏焊死秒开 + 2/3/4屏丝滑多开 + 菜单零遮挡",
   "publishedAt": "2026-12-26",
-  "notes": "### 千机阁 v2.1.0 重大版本升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **重磅：AI 专属「⚡ 协议」官方 API 直连对话窗**：仅针对 AI 账号开放顶栏 `⚡ 协议 | 网页` 真实切换！支持 Google Gemini（含免费 AI Studio Key、gemini-4-hydrogen/carbon/neon）、DeepSeek、OpenAI、Claude、Grok、Kimi、豆包、通义千问及任意兼容接口；自动复用该账号独立代理、0 浏览器内存占用、永不被谷歌拦截，并在群聊中心/拆单台/协作流中实现休眠号也能 100% 后台全自动派活与一键汇总\n- **全平台未读聊天/私信红点计数 + 实时消息摘要**：自动抓取抖音、小红书、B站、X、TikTok、今日头条等平台顶栏与弹出的未读私信数（如 `2条未读` + `💬 发信人: 聊天内容`），实时在账号卡片和最左侧平台图标上显示醒目红点角标\n- **左侧平台栏 & 账号列表丝滑拖拽排序 + 一键智能排序**：支持直接上下拖拽调整最左侧所有平台图标顺序和账号卡片顺序并自动记忆；右上角及右键菜单支持一键「智能排序」（有未读红点置顶 → 在线运行中优先 → 高频常用靠前）与「置顶到第一位 / 恢复默认」\n- **剪贴板智能识别一键确认填入**：在浏览器按 F12 复制 cURL（完整兼容 bash / Windows cmd / PowerShell）或复制官方 API Key 后，打开千机阁「Cookie」或「⚡ 协议」配置面板自动弹出绿色确认条，无需粘贴、点一下确认直接填入并生效\n- **新增 Windows 免安装压缩包（.zip）**：除 `.exe` 安装版外，现同步提供 `QianJiGe-Win-2.1.0-x64.zip`，解压即用、避免浏览器或聊天工具拦截 `.exe` 下载",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.0",
+  "notes": "### 千机阁 v2.1.1 丝滑体验专项升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **正版 Chrome 融合窗彻底无顶栏焊死 + 后台静默预热秒开**：自动裁切隐藏 Chrome 自带标题栏及缩小/最大化/关闭按钮，底层禁用拖拽缩放与系统菜单关闭命令，完全焊死在对应账号窗口内；开机自动后台隐身预热已开启的谷歌邮箱，切号 2 毫秒真正秒开，冷启提速 2~3 倍，进程意外退出自动秒复活\n- **切换账号秒隐绝不跟随 · 全部下拉菜单零遮挡**：切换其他平台/账号、打开主题色板/单屏/缩放/工具箱等任意下拉菜单或弹窗时，融合窗 2 毫秒内立即隐身让位，绝不残留、绝不遮挡；后台融合桥随主程序自动退出，零进程残留\n- **2屏 / 3屏 / 4屏 多开布局重磅修复**：默认按当前选中平台清爽排布（并支持顶栏一键切换「仅当前平台 / 全部窗口」与滚轮平滑浏览），4 个谷歌邮箱支持真·2×2 同屏实时并排操作，切换平台自动同步顶栏状态且卡片严格按 1/2/3/4 顺序排列\n- **零源码独立更新源 + Windows 免安装 `.zip` 压缩包**：在线自动更新已切换至独立公开下载仓 `Healer-18/qianjige-release`，同时提供 Windows `.zip` 免安装压缩包、`.exe` 安装版/便携版与 macOS 双架构全套包",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.1",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.0/QianJiGe-Setup-2.1.0.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.0/QianJiGe-Win-2.1.0-x64.zip",
-    "winPortable": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.0/QianJiGe-Win-2.1.0-x64.exe",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.0/QianJiGe-Mac-2.1.0-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.0/QianJiGe-Mac-2.1.0-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Setup-2.1.1.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Win-2.1.1-x64.zip",
+    "winPortable": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Win-2.1.1-x64.exe",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Mac-2.1.1-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Mac-2.1.1-x64.dmg"
   }
 }
