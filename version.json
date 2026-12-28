@@ -1,13 +1,13 @@
 {
-  "version": "2.1.3",
-  "title": "千机阁 v2.1.3 · 全页丝滑自动翻译终极版（悬停折叠下拉菜单、多行输入框与 Shadow DOM 100% 全覆盖）",
+  "version": "2.1.4",
+  "title": "千机阁 v2.1.4 · 紧急热修：彻底消除 MYMEMORY WARNING 英文刷屏，切换 Chrome 官方批量 JSON 翻译通道",
   "publishedAt": "2026-12-28",
-  "notes": "### 千机阁 v2.1.3 全页+子页丝滑翻译终极升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **主窗口 + 「返回原列表」子页覆盖层 100% 全自动流式翻译**：点击站内新链接弹出的子页（如 TikTok Shop 商城、商品详情、文档子页等）同步接入完整流式自动翻译、滚动增量补翻、SPA 页内跳转翻译与子页顶栏手动翻译按钮\n- **彻底解决海外官网下拉菜单、多行输入框与中英混排商品标题漏翻**：精准收窄图标过滤规则，不再误跳过带 `role=\"presentation\"` / `aria-hidden=\"true\"` 的折叠下拉菜单，放行 `<textarea placeholder>` 占位提示，支持以英文为主的中英混排商品标题（如 `【Cozy Christmas Gifts】...`）以及 Shadow DOM / 同源 iframe 递归扫描\n- **首屏优先 + 4 路并发 + 12,000 条本地高速缓存**：DOM 就绪 120ms 即先翻首屏（约 200ms 出字），隐藏下拉菜单与下半页后台 4 路并发静默补齐，动画帧无卡顿写入；静止 0 CPU 占用",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.3",
+  "notes": "### 千机阁 v2.1.4 重要热修（建议所有 v2.1.x 用户立即一键无损升级）\n\n- **彻底修复页面出现 `MYMEMORY WARNING` 英文警告刷屏问题**：彻底移除每日 5000 字符上限的 MyMemory 免费回退接口，主通道全面升级为 **Chrome 官方批量 JSON 数组翻译接口（`dict-chrome-ex`）**——单次 POST 直接批量翻译 42 条文本、精准 1 对 1 返回、对共享代理 IP 友好且大幅提升译文准确度（如 `Track` 精准译为 `追踪` 而非 `轨道`）\n- **内置防污染熔断保护**：严格拦截任何接口报错、配额警告或异常超长文本，绝不写入网页与本地缓存；网络波动时安全保留原文，永不破坏页面布局\n- **完整保留 v2.1.3 全页+子页丝滑翻译**：主窗口与「返回原列表」子页覆盖层、悬停折叠下拉菜单、多行输入框与中英混排商品标题均 100% 丝滑自动翻译",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.4",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.3/QianJiGe-Setup-2.1.3.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.3/QianJiGe-Win-2.1.3-x64.zip",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.3/QianJiGe-Mac-2.1.3-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.3/QianJiGe-Mac-2.1.3-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.4/QianJiGe-Setup-2.1.4.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.4/QianJiGe-Win-2.1.4-x64.zip",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.4/QianJiGe-Mac-2.1.4-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.4/QianJiGe-Mac-2.1.4-x64.dmg"
   }
 }

@@ -6,7 +6,7 @@
 
 **一人坐镇中枢，统御千军万马 · 跨平台多 AI 独立隔离分网、官方协议直连、智能群聊协作与自媒体矩阵桌面工作室**
 
-[![Latest Release](https://img.shields.io/badge/最新版本-v2.1.3-2563eb?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
+[![Latest Release](https://img.shields.io/badge/最新版本-v2.1.4-2563eb?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
 [![Platform](https://img.shields.io/badge/支持系统-Windows%20(.zip%20%2F%20.exe)%20%7C%20macOS%20(M系列%20%2F%20Intel)-e11d48?style=flat-square)](https://github.com/Healer-18/qianjige-release/releases/latest)
 [![Google Auth](https://img.shields.io/badge/谷歌全家桶-正版%20Chrome%20零延迟融合%20%2B%20AI%20官方协议直连-16a34a?style=flat-square)](#核心亮点)
 [![Proxy](https://img.shields.io/badge/代理内核-内置%20sing--box%20多端口独立分流-0ea5e9?style=flat-square)](#核心亮点)
