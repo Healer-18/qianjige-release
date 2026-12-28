@@ -1,14 +1,13 @@
 {
-  "version": "2.1.1",
-  "title": "千机阁 v2.1.1 · 谷歌融合窗无顶栏焊死秒开 + 2/3/4屏丝滑多开 + 菜单零遮挡",
-  "publishedAt": "2026-12-26",
-  "notes": "### 千机阁 v2.1.1 丝滑体验专项升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **正版 Chrome 融合窗彻底无顶栏焊死 + 后台静默预热秒开**：自动裁切隐藏 Chrome 自带标题栏及缩小/最大化/关闭按钮，底层禁用拖拽缩放与系统菜单关闭命令，完全焊死在对应账号窗口内；开机自动后台隐身预热已开启的谷歌邮箱，切号 2 毫秒真正秒开，冷启提速 2~3 倍，进程意外退出自动秒复活\n- **切换账号秒隐绝不跟随 · 全部下拉菜单零遮挡**：切换其他平台/账号、打开主题色板/单屏/缩放/工具箱等任意下拉菜单或弹窗时，融合窗 2 毫秒内立即隐身让位，绝不残留、绝不遮挡；后台融合桥随主程序自动退出，零进程残留\n- **2屏 / 3屏 / 4屏 多开布局重磅修复**：默认按当前选中平台清爽排布（并支持顶栏一键切换「仅当前平台 / 全部窗口」与滚轮平滑浏览），4 个谷歌邮箱支持真·2×2 同屏实时并排操作，切换平台自动同步顶栏状态且卡片严格按 1/2/3/4 顺序排列\n- **零源码独立更新源 + Windows 免安装 `.zip` 压缩包**：在线自动更新已切换至独立公开下载仓 `Healer-18/qianjige-release`，同时提供 Windows `.zip` 免安装压缩包、`.exe` 安装版/便携版与 macOS 双架构全套包",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.1",
+  "version": "2.1.2",
+  "title": "千机阁 v2.1.2 · 全页丝滑流式自动翻译引擎 v2（含悬停下拉菜单与动态内容 0 卡顿全中文化）",
+  "publishedAt": "2026-12-28",
+  "notes": "### 千机阁 v2.1.2 丝滑翻译重磅升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **重磅：全页丝滑流式自动翻译引擎 v2**：单轮支持提取高达 480 条去重词条（覆盖 1,500+ 节点），彻底打破旧版 55 条上限；自动预翻译所有默认隐藏的悬停下拉菜单、按钮文字、输入框提示与下拉选项，鼠标悬停瞬间即 100% 中文零闪烁\n- **首屏优先 + 4 路并发 + 12,000 条本地内存缓存**：DOM 就绪 120ms 即开始翻译首屏（约 200ms 出字），下半页与下拉菜单后台 4 路并发流式写入浏览器动画帧，全程 0 卡顿；常见词条 0ms 瞬出\n- **零开销动态增量补翻**：内置轻量 DOM 变化监听，静止时 0 CPU 占用；查单、切标签、弹窗出现新英文时自动仅补翻新增节点\n- **细节修复**：网站标题拉取自动解码 HTML 实体（如 `USPS.com&reg;` 干净显示为 `USPS.com®`），并保留行内链接前后空格；完整包含 v2.1.1 谷歌融合窗无顶栏焊死秒开与丝滑多屏升级",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.2",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Setup-2.1.1.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Win-2.1.1-x64.zip",
-    "winPortable": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Win-2.1.1-x64.exe",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Mac-2.1.1-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.1/QianJiGe-Mac-2.1.1-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.2/QianJiGe-Setup-2.1.2.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.2/QianJiGe-Win-2.1.2-x64.zip",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.2/QianJiGe-Mac-2.1.2-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.2/QianJiGe-Mac-2.1.2-x64.dmg"
   }
 }
