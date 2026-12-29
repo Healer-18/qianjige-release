@@ -1,13 +1,13 @@
 {
-  "version": "2.1.7",
-  "title": "千机阁 v2.1.7 · 全语言（英/日/韩等100+语种）极速零延迟自动翻译引擎",
+  "version": "2.1.8",
+  "title": "千机阁 v2.1.8 · 代理池一屏极简重构 + 16 国订阅精准识别（完整保留 v2.1.7 全语言零延迟翻译）",
   "publishedAt": "2026-12-29",
-  "notes": "### 千机阁 v2.1.7 翻译引擎重磅升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **真正全语言自动翻简体中文（覆盖 100+ 语种）**：彻底修复韩文、日文不翻译问题！精准支持韩文（含单字按钮）、日文假名与日文页纯汉字词条（如 `注文履歴`/`送料無料`/`税込` 自动按日语精准转中文），以及俄文、泰文、阿拉伯文、越南语与欧洲各国语言；自动跳过原生中文站零干扰\n- **体感近 0 延迟 · 三层极速架构**：\n  - **预加载层直连主进程**：彻底取消旧版 1.8 秒轮询中转，页面 `DOMContentLoaded` 0 毫秒启动 + 30ms 动态微防抖 + 滚动瀑布流续翻 + SPA 路由监听；点击「自动中文:关」1 毫秒秒还原原文\n  - **0ms 内置词典 + 50,000 词条磁盘持久化缓存**：内置 260+ 高频英/日/韩 UI 词条零网络包瞬翻；历史译文自动落盘保存，重启软件秒载，二次访问 `< 3ms` 直接命中\n  - **视口首屏快车道 + 双域名 4 路并发 + 启动预热连接**：启动即预热翻译长连接跳过握手耗时，优先秒翻肉眼可见区域并多路并发流式补全全页与隐藏下拉菜单\n- **完整保留 v2.1.6 全部核心能力**：深度防关联指纹实装、内置纯净家宽雷达（Mihomo + SoftEther 兼容）、`sing-box` 多国智能跳板、XBuding 纯净度体检、6 款独立液态玻璃主题与群聊纯净直回",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.7",
+  "notes": "### 千机阁 v2.1.8 代理池极简重构与多国订阅修复（无感覆盖更新，100% 保留登录态与配置）\n\n- **代理池一屏极简重构**：首屏直达「左栏账号出口配置 + 右栏导入与可用节点」；把内置 `sing-box` 状态与启停按钮收进导入卡标题栏，移除冗余占位与杂乱按钮\n- **自有静态家宽与机场订阅优先**：单行粘贴与批量导入均原生支持 `socks5://`、`http://` 及 `IP:端口:账号:密码` 格式，贴入即用；免费家宽雷达（VPN Gate）与内嵌 XBuding 网页默认折叠到底部 1 行「进阶备用工具」抽屉，日常清爽无干扰（点击账号风险标自动展开详查）\n- **彻底修复订阅国家识别与 VMess 节点命名**：修复旧版按未解码 URL/Base64 匹配导致多国节点被误标为 `DE` 的问题，新增 `vmess://` Base64 `ps` 真实节点名解析；历史已导入节点无需重导自动按真实国家归类（`US / JP / HK / SG / GB / TW / KR / DE / CA / AU / FR` 等 16 国），多国智能跳板与防关联指纹国家码同步精准匹配\n- **完整继承 v2.1.7 & v2.1.6 全部核心能力**：100+ 语种极速零延迟原生预加载翻译与 50,000 词条本地缓存、深度防关联指纹实装、内置纯净家宽雷达与 XBuding 纯净度体检",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.8",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Setup-2.1.7.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Win-2.1.7-x64.zip",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Mac-2.1.7-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Mac-2.1.7-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Setup-2.1.8.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Win-2.1.8-x64.zip",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Mac-2.1.8-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Mac-2.1.8-x64.dmg"
   }
 }
