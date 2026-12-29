@@ -1,13 +1,13 @@
 {
-  "version": "2.1.6",
-  "title": "千机阁 v2.1.6 · 深度防关联指纹实装 + 内置纯净家宽雷达与多国智能跳板",
-  "publishedAt": "2026-12-28",
-  "notes": "### 千机阁 v2.1.6 重大网络与防关联升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **深度防关联指纹真正注入生效**：按账号分区与出口国家通过 CDP + 预加载脚本统一覆盖时区（含美洲/日韩/欧洲/拉美墨西哥与哥伦比亚）、语言与 `Accept-Language` 请求头、UA 与 `Sec-CH-UA` Client Hints、确定性 Canvas/WebGL/Audio 指纹（同号稳定、异号防关联且 `toString()` 保持原生特征）与 WebRTC 防泄漏策略（代理窗口强制 `disable_non_proxied_udp`）\n- **堵住代理直连与 DNS 泄漏 + 异常熔断**：海外独立代理取消国内绕过清单防止关联域名走本地 IP 泄漏；Chrome 融合窗同步支持按国家 `--lang`、WebRTC 防泄漏与 `--host-resolver-rules` 杜绝本地 DNS 泄漏；新增出口 IP 监控（每 3 分钟巡检），出口国家变化立即自动熔断断网并写入风控审计日志\n- **内置「纯净家宽雷达」+ SoftEther 握手兼容修复 + 多国智能跳板**：\n  - 内置静默托管 Mihomo 多端口引擎与 SoftEther OpenVPN 协议兼容垫片，彻底解决 TCP 握手死锁超时并支持隧道内远程 DNS 解析\n  - 全量并发握手初筛（仅保留真实握得通的活节点）+ 固定家宽池持久化（切页/重启不丢）+ 优胜劣汰自动更替 + 跨天稳定性四档追踪\n  - 内置 `sing-box` 多国跳板联动：自动按目标国家就近配对跳板（日韩走日、美墨走美、欧走欧/新），美日韩多国家宽同时稳连、不受外部代理切换影响，且重启后自动静默恢复\n- **内嵌 XBuding（ip.xbuding.com）纯净度体检与严格推荐筛选**：支持全员/单窗口纯净度检测与精确 `/ip/<IP>` 详查页，严控推荐门槛（自动剔除有滥用记录、被标代理/VPN 与非 TikTok 推荐节点）；同步修复打包后 `sing-box` 内核路径识别问题并升级代理池一键智能联动",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.6",
+  "version": "2.1.7",
+  "title": "千机阁 v2.1.7 · 全语言（英/日/韩等100+语种）极速零延迟自动翻译引擎",
+  "publishedAt": "2026-12-29",
+  "notes": "### 千机阁 v2.1.7 翻译引擎重磅升级（无感覆盖更新，100% 保留登录态与设置）\n\n- **真正全语言自动翻简体中文（覆盖 100+ 语种）**：彻底修复韩文、日文不翻译问题！精准支持韩文（含单字按钮）、日文假名与日文页纯汉字词条（如 `注文履歴`/`送料無料`/`税込` 自动按日语精准转中文），以及俄文、泰文、阿拉伯文、越南语与欧洲各国语言；自动跳过原生中文站零干扰\n- **体感近 0 延迟 · 三层极速架构**：\n  - **预加载层直连主进程**：彻底取消旧版 1.8 秒轮询中转，页面 `DOMContentLoaded` 0 毫秒启动 + 30ms 动态微防抖 + 滚动瀑布流续翻 + SPA 路由监听；点击「自动中文:关」1 毫秒秒还原原文\n  - **0ms 内置词典 + 50,000 词条磁盘持久化缓存**：内置 260+ 高频英/日/韩 UI 词条零网络包瞬翻；历史译文自动落盘保存，重启软件秒载，二次访问 `< 3ms` 直接命中\n  - **视口首屏快车道 + 双域名 4 路并发 + 启动预热连接**：启动即预热翻译长连接跳过握手耗时，优先秒翻肉眼可见区域并多路并发流式补全全页与隐藏下拉菜单\n- **完整保留 v2.1.6 全部核心能力**：深度防关联指纹实装、内置纯净家宽雷达（Mihomo + SoftEther 兼容）、`sing-box` 多国智能跳板、XBuding 纯净度体检、6 款独立液态玻璃主题与群聊纯净直回",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.7",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.6/QianJiGe-Setup-2.1.6.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.6/QianJiGe-Win-2.1.6-x64.zip",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.6/QianJiGe-Mac-2.1.6-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.6/QianJiGe-Mac-2.1.6-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Setup-2.1.7.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Win-2.1.7-x64.zip",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Mac-2.1.7-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.7/QianJiGe-Mac-2.1.7-x64.dmg"
   }
 }
