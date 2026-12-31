@@ -1,13 +1,13 @@
 {
-  "version": "2.1.8",
-  "title": "千机阁 v2.1.8 · 深度根治网络阶段性掉线 + 代理自动自愈与断网自动重连",
-  "publishedAt": "2026-12-29",
-  "notes": "### 千机阁 v2.1.8 网络稳定性深度加固（无感覆盖更新，100% 保留登录态与设置）\n\n- **SOCKS5 真实协议握手校验 + 失效端口自动自愈**：彻底解决本机代理软件（如 iKuuuVPN / Clash）将非 SOCKS5 端口（如 `7891`）误分配给账号导致周期性超时掉线的问题；启动时自动校验握手，失效本地端口秒级无缝切回正常系统代理\n- **出口巡检同代理去重降载 + 严防误熔断**：10+ 个共享本地代理的账号合并每 5 分钟仅发 1 次双节点容错探针（后台代理负载直降 90%）；本机共享 VPN 客户端切换节点平滑更新基线、绝不误断网，仅对独立静态/远端专属代理保留二次确认熔断\n- **瞬时波动自动重连 + 后台窗口降压**：隔离窗口遇到 VPN 切线或瞬时断网自动执行指数退避重连（2.5s → 6s → 12s）并在网络恢复时自动唤醒；隐藏后台窗口巡检降频至 18 秒、翻译并发优化为温和 3 路，多开 17+ 窗口依旧稳如磐石\n- **完整包含前期全部核心升级**：v2.1.7 全语言（英/日/韩等 100+ 语种）极速零延迟翻译引擎与 5 万条持久化缓存、v2.1.6 深度防关联指纹与纯净家宽雷达、6 款独立液态玻璃主题与群聊纯净直回",
-  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.1.8",
+  "version": "2.2.0",
+  "title": "千机阁 v2.2.0 · 安全边界收紧 · 自动更新推送 · 工程化加固",
+  "publishedAt": "2026-12-31",
+  "releaseUrl": "https://github.com/Healer-18/qianjige-release/releases/tag/v2.2.0",
+  "notes": "1. 新增后台定时（30 分钟）与窗口聚焦自动检测更新推送，顶栏常驻新版本提醒胶囊，无需手动点击检查。\n2. 安全边界收紧：IPC 三级权限校验与脱敏审计日志、MCP 令牌加密存储与只读/控制分级轮换吊销、代理内核 SHA-256 强制校验、备份文件可选 AES-256-GCM 口令加密、GitHub 外部技能先审查风险再确认导入。\n3. 工程化补齐：新增核心链路冒烟测试、提交级 CI 质检、package-lock.json 依赖锁定、翻译缓存独立模块与 12 MB/50,000 条上限治理、脱敏诊断报告一键复制与导出。\n4. 版本单一来源对齐：应用、MCP、version.json、README 与说明书统一为 v2.2.0；覆盖升级保留现有本地数据目录与登录状态。",
   "downloads": {
-    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Setup-2.1.8.exe",
-    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Win-2.1.8-x64.zip",
-    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Mac-2.1.8-arm64.dmg",
-    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.1.8/QianJiGe-Mac-2.1.8-x64.dmg"
+    "win": "https://github.com/Healer-18/qianjige-release/releases/download/v2.2.0/QianJiGe-Setup-2.2.0.exe",
+    "winZip": "https://github.com/Healer-18/qianjige-release/releases/download/v2.2.0/QianJiGe-Win-2.2.0-x64.zip",
+    "macArm64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.2.0/QianJiGe-Mac-2.2.0-arm64.dmg",
+    "macX64": "https://github.com/Healer-18/qianjige-release/releases/download/v2.2.0/QianJiGe-Mac-2.2.0-x64.dmg"
   }
 }
